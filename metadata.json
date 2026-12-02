@@ -1,0 +1,6 @@
+{
+  "name": "Camisa 13 — Complexo Esportivo em Gravataí",
+  "description": "Complexo esportivo e de entretenimento em Gravataí - RS com Futebol Society, Futsal, Vôlei, sistema Grava Jogo por link, churrasqueira, bar e sinuca.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
